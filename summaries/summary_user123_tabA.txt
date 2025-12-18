@@ -1,0 +1,10 @@
+User Intent: The user wants help implementing MutationObserver, suggestions for a weird startup idea, and an explanation for goldfish behavior.
+Current Task: The user is seeking an explanation for why their goldfish seems to stare at them.
+Constraints:
+*   MutationObserver implementation must be optimized for performance.
+*   Startup idea must be weird.
+Preferences:
+*   None specified.
+Open Questions:
+*   How to implement MutationObserver.
+*   How to optimize MutationObserver for performance.

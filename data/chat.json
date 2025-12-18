@@ -1,0 +1,22 @@
+{
+  "sessionId": "chatgpt_1706342400_a1b2c3",
+  "platform": "chatgpt",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Hello, how are you?",
+      "timestamp": 1706342400000
+    },
+    {
+      "role": "assistant",
+      "content": "I'm doing well, thank you!",
+      "timestamp": 1706342460000
+    },
+    {
+      "role": "user",
+      "content": "Can you help me implement the MutationObserver?",
+      "timestamp": 1706342520000
+    }
+  ],
+  "url": "https://chat.openai.com/chat/test_123"
+}
